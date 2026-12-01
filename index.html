@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FB Project — Social Feed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/container.css">
+</head>
+
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="header">
+        <div class="left-section">
+            <img src="Images/logo/facebook.png" alt="Facebook Logo" class="brand-logo" title="Home">
+            <div class="header-search-box">
+                <img src="Images/icons/search icon.png" alt="Search">
+                <input type="text" id="search-input" placeholder="Search Facebook">
+            </div>
+        </div>
+
+        <div class="middle-section">
+            <button class="middle-section-icon-linkbox active" title="Home" type="button">
+                <img src="Images/icons/home-icon.png" alt="Home">
+            </button>
+            <button class="middle-section-icon-linkbox" title="Videos" type="button">
+                <img src="Images/icons/video-icon.png" alt="Videos">
+            </button>
+            <button class="middle-section-icon-linkbox" title="Marketplace" type="button">
+                <img src="Images/icons/marketplace-icon.png" alt="Marketplace">
+            </button>
+            <button class="middle-section-icon-linkbox" title="Gaming" type="button">
+                <img src="Images/icons/gaming-icon.png" alt="Gaming">
+            </button>
+        </div>
+
+        <div class="right-section">
+            <button class="right-section-icon-link hide-mobile" title="Menu" type="button">
+                <img class="icon-link" src="Images/icons/app-icon.png" alt="Apps">
+            </button>
+            <button class="right-section-icon-link" title="Messenger" type="button">
+                <img class="icon-link" src="Images/icons/messenger.png" alt="Messenger">
+            </button>
+            <a class="right-section-icon-link" href="https://web.facebook.com/notifications/" target="_blank"
+                rel="noopener noreferrer" title="Notifications">
+                <img class="icon-link" src="Images/icons/notifications-icon.png" alt="Notifications">
+                <span class="notifications-count">12</span>
+            </a>
+            <div class="profile-pix-box" id="profile-pix-box" title="Account">
+                <div class="header-profile-pix">
+                    <img src="Images/pictures/IMG_20220501_124717_897.jpg" alt="Tiamiyu Sodiq">
+                </div>
+                <div class="online"></div>
+            </div>
+        </div>
+
+        <!-- Dropdown Settings Menu -->
+        <div class="settings-menu" id="settings-menu">
+            <div class="settings-menu-inner">
+                <div class="theme-toggle-row">
+                    <span>Dark Mode</span>
+                    <div id="dark-btn" role="button" tabindex="0" aria-label="Toggle Dark Mode">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="settings-menu-profile-image-box">
+                    <img src="Images/pictures/my-profile-picture.jpg" alt="Tiamiyu Sodiq">
+                    <div class="settings-menu-profile-image-info">
+                        <p>Tiamiyu Sodiq</p>
+                        <a href="https://web.facebook.com/kolleyhanz/photos" target="_blank"
+                            rel="noopener noreferrer">See your info and pictures</a>
+                    </div>
+                </div>
+                <hr>
+                <a href="#" class="settings-menu-info-box">
+                    <span class="settings-icon-wrap">
+                        <img src="Images/icons/feedback.png" alt="">
+                    </span>
+                    <div class="settings-menu-profile-image-info">
+                        <p>Give Feedback</p>
+                        <span>Help us improve the new design</span>
+                    </div>
+                </a>
+                <hr>
+                <a href="#" class="settings-menu-info-box">
+                    <span class="settings-icon-wrap">
+                        <img src="Images/icons/linkedin-logo-24.png" alt="">
+                    </span>
+                    <div class="settings-menu-profile-image-info">
+                        <p>Contact Us</p>
+                        <span>Connect with our support team</span>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/t.s.o_creativedev" target="_blank" rel="noopener noreferrer"
+                    class="settings-menu-info-box">
+                    <span class="settings-icon-wrap">
+                        <img src="Images/icons/instagram_717392.png" alt="">
+                    </span>
+                    <div class="settings-menu-profile-image-info">
+                        <p>Reach us on Instagram</p>
+                        <span>@t.s.o_creativedev</span>
+                    </div>
+                </a>
+                <div class="settings-menu-info-box logout-row">
+                    <span class="settings-icon-wrap">
+                        <img src="Images/icons/add-create icon.png" alt="">
+                    </span>
+                    <div class="settings-menu-profile-image-info">
+                        <p>JOIN US</p>
+                        <span>Become part of the community</span>
+                    </div>
+                    <button id="logout-btn" type="button">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main 3-Column Layout -->
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="imp-link">
+                <a href="#"><img src="Images/icons/user-friends.png" alt=""><span>Friends</span></a>
+                <a href="#"><img src="Images/icons/user-groups.png" alt=""><span>Groups</span></a>
+                <a href="#"><img src="Images/icons/video-icon.png" alt=""><span>Latest News</span></a>
+                <a href="#"><img src="Images/icons/marketplace-icon.png" alt=""><span>Marketplace</span></a>
+                <a href="download-file/images.rar" download><img src="Images/icons/save-fill.png" alt=""><span>Download
+                        Assets</span></a>
+                <a href="#" class="see-more-link">See More</a>
+            </div>
+
+            <div class="profession-box">
+                <p class="sidebar-section-title">Your Shortcuts</p>
+                <a href="#"><img src="Images/images/image-5.png" alt=""><span>Software Developers</span></a>
+                <a href="#"><img src="Images/images/image-6.png" alt=""><span>Web Design Course</span></a>
+                <a href="#"><img src="Images/images/image-7.png" alt=""><span>Full Stack Development</span></a>
+                <a href="#"><img src="Images/images/image-8.png" alt=""><span>Website Expert</span></a>
+            </div>
+        </aside>
+
+        <!-- Center Feed -->
+        <main class="main-content">
+            <!-- Stories Carousel -->
+            <div class="story-gallary">
+                <a class="story create-story" href="https://web.facebook.com/stories/create/" target="_blank"
+                    rel="noopener noreferrer">
+                    <img class="story-image" src="Images/pictures/my-profile-picture.jpg" alt="Your Story">
+                    <div class="story-create-footer">
+                        <div class="story-plus-badge">
+                            <img src="Images/icons/verify icon.png" alt="+">
+                        </div>
+                        <p>Post Story</p>
+                    </div>
+                </a>
+
+                <div class="story">
+                    <img class="story-image" src="Images/status/status-7.jpg" alt="Olayimika">
+                    <div class="story-bg-gradient"></div>
+                    <img class="post-story-img" src="Images/status/status-7.jpg" alt="">
+                    <p>Olayimika</p>
+                </div>
+
+                <div class="story">
+                    <img class="story-image" src="Images/status/status-9.jpg" alt="Sheik Haseem">
+                    <div class="story-bg-gradient"></div>
+                    <img class="post-story-img" src="Images/status/status-9.jpg" alt="">
+                    <p>Sheik Haseem</p>
+                </div>
+
+                <div class="story">
+                    <img class="story-image" src="Images/status/status-6.jpg" alt="Mr Pascal">
+                    <div class="story-bg-gradient"></div>
+                    <img class="post-story-img" src="Images/status/status-6.jpg" alt="">
+                    <p>Mr Pascal</p>
+                </div>
+
+                <div class="story">
+                    <img class="story-image" src="Images/status/status-1.jpg" alt="Hush">
+                    <div class="story-bg-gradient"></div>
+                    <img class="post-story-img" src="Images/status/status-1.jpg" alt="">
+                    <p>Hush</p>
+                </div>
+            </div>
+
+            <!-- Create Post Card -->
+            <div class="profile-info-box card">
+                <div class="composer-top">
+                    <img src="Images/pictures/my-profile-picture.jpg" alt="Tiamiyu Sodiq" class="avatar">
+                    <div class="info-box">
+                        <p>Tiamiyu Sodiq</p>
+                        <small>Public <img src="Images/icons/verify icon.png" alt="Public"></small>
+                    </div>
+                </div>
+                <div class="info-textarea">
+                    <textarea id="post-input" rows="2" placeholder="What's on your mind, Sodiq?"></textarea>
+                </div>
+                <div class="composer-footer">
+                    <div class="writen-post-link">
+                        <a href="#"><img src="Images/icons/upload.svg" alt=""> Live Video</a>
+                        <a href="#"><img src="Images/icons/video.png" alt=""> Photo/Video</a>
+                        <a href="#"><img src="Images/icons/love.png" alt=""> Feeling/Activity</a>
+                    </div>
+                    <button id="publish-post-btn" class="btn-primary" type="button">Post</button>
+                </div>
+            </div>
+
+            <!-- Feed Posts Container -->
+            <div id="feed-posts">
+                <article class="post-content-box card">
+                    <div class="post-header">
+                        <div class="post-author">
+                            <img class="profile-pix" src="Images/pictures/my-profile-picture.jpg" alt="Tiamiyu Sodiq">
+                            <div class="post-content-info">
+                                <p class="name">Tiamiyu Sodiq</p>
+                                <span>June 24, 2023 at 10:40 AM</span>
+                            </div>
+                        </div>
+                        <button class="post-more-btn" type="button" aria-label="More options">•••</button>
+                    </div>
+                    <p class="post-text">
+                        Subscribe <a class="easy-link" href="#">@Easy Tutorials</a> YouTube channel to watch more videos
+                        on website development and UI designs. <a href="#">#EasyTutorials</a> <a
+                            href="#">#YouTubeChannel</a>
+                    </p>
+                    <div class="post-media">
+                        <img class="post-content-image" src="Images/images/image-4.jpg" alt="Post attachment">
+                    </div>
+                    <div class="post-content-below-details">
+                        <div class="post-content-below-icon">
+                            <button class="reaction-btn" type="button"><img src="Images/icons/love.png" alt="Like">
+                                <span class="count">120</span></button>
+                            <button class="reaction-btn" type="button"><img src="Images/icons/app-icon.png"
+                                    alt="Comment"> <span>45</span></button>
+                            <button class="reaction-btn" type="button"><img src="Images/icons/home-icon.png"
+                                    alt="Share"> <span>18</span></button>
+                        </div>
+                        <div class="post-rightside-profile">
+                            <img class="profile-image" src="Images/pictures/my-profile-picture.jpg" alt="">
+                            <img class="drop-icon" src="Images/icons/save-fill.png" alt="">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-content-box card">
+                    <div class="post-header">
+                        <div class="post-author">
+                            <img class="profile-pix" src="Images/pictures/my-profile-picture.jpg" alt="Tiamiyu Sodiq">
+                            <div class="post-content-info">
+                                <p class="name">Tiamiyu Sodiq</p>
+                                <span>June 24, 2023 at 10:40 AM</span>
+                            </div>
+                        </div>
+                        <button class="post-more-btn" type="button" aria-label="More options">•••</button>
+                    </div>
+                    <p class="post-text">
+                        Building responsive layouts with modern CSS Flexbox and Grid makes interfaces shine on every
+                        screen size. <a href="#">#WebDev</a> <a href="#">#Frontend</a>
+                    </p>
+                    <div class="post-media">
+                        <img class="post-content-image" src="Images/images/image-5.png" alt="Post attachment">
+                    </div>
+                    <div class="post-content-below-details">
+                        <div class="post-content-below-icon">
+                            <button class="reaction-btn" type="button"><img src="Images/icons/love.png" alt="Like">
+                                <span class="count">94</span></button>
+                            <button class="reaction-btn" type="button"><img src="Images/icons/app-icon.png"
+                                    alt="Comment"> <span>22</span></button>
+                            <button class="reaction-btn" type="button"><img src="Images/icons/home-icon.png"
+                                    alt="Share"> <span>11</span></button>
+                        </div>
+                        <div class="post-rightside-profile">
+                            <img class="profile-image" src="Images/pictures/my-profile-picture.jpg" alt="">
+                            <img class="drop-icon" src="Images/icons/save-fill.png" alt="">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-content-box card">
+                    <div class="post-header">
+                        <div class="post-author">
+                            <img class="profile-pix" src="Images/pictures/my-profile-picture.jpg" alt="Tiamiyu Sodiq">
+                            <div class="post-content-info">
+                                <p class="name">Tiamiyu Sodiq</p>
+                                <span>June 24, 2023 at 10:40 AM</span>
+                            </div>
+                        </div>
+                        <button class="post-more-btn" type="button" aria-label="More options">•••</button>
+                    </div>
+                    <p class="post-text">
+                        Clean UI design starts with proper spacing, contrast, and typography hierarchy. <a
+                            href="#">#UIDesign</a> <a href="#">#TSOCreativeDev</a>
+                    </p>
+                    <div class="post-media">
+                        <img class="post-content-image" src="Images/images/image-10.png" alt="Post attachment">
+                    </div>
+                    <div class="post-content-below-details">
+                        <div class="post-content-below-icon">
+                            <button class="reaction-btn" type="button"><img src="Images/icons/love.png" alt="Like">
+                                <span class="count">210</span></button>
+                            <button class="reaction-btn" type="button"><img src="Images/icons/app-icon.png"
+                                    alt="Comment"> <span>64</span></button>
+                            <button class="reaction-btn" type="button"><img src="Images/icons/home-icon.png"
+                                    alt="Share"> <span>39</span></button>
+                        </div>
+                        <div class="post-rightside-profile">
+                            <img class="profile-image" src="Images/pictures/my-profile-picture.jpg" alt="">
+                            <img class="drop-icon" src="Images/icons/save-fill.png" alt="">
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <button class="load-more" id="load-more-btn" type="button">Load More</button>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="right-sidebar-bg card">
+                <div class="sidebar-header">
+                    <p>Events</p>
+                    <a href="#">See All</a>
+                </div>
+
+                <div class="box-group">
+                    <div class="social-media-box">
+                        <div class="box-18">18</div>
+                        <div class="box-march">March</div>
+                    </div>
+                    <div class="social-media-textbox">
+                        <h4>Social Media</h4>
+                        <p><img src="Images/icons/verify icon.png" alt=""> Wilson Tech Park</p>
+                        <a href="#">More Info</a>
+                    </div>
+                </div>
+
+                <div class="box-group">
+                    <div class="social-media-box">
+                        <div class="box-18">22</div>
+                        <div class="box-march">June</div>
+                    </div>
+                    <div class="social-media-textbox">
+                        <h4>Mobile Marketing</h4>
+                        <p><img src="Images/icons/verify icon.png" alt=""> Wilson Tech Park</p>
+                        <a href="#">More Info</a>
+                    </div>
+                </div>
+
+                <div class="sidebar-header">
+                    <p>Advertisement</p>
+                    <a href="#" id="toggle-ad-btn">Close</a>
+                </div>
+
+                <div class="ad-image" id="ad-box">
+                    <img src="Images/images/image-10.png" alt="Sponsored Ad">
+                </div>
+
+                <div class="sidebar-header">
+                    <p>Contacts</p>
+                    <a href="#" id="toggle-chat-btn">Hide Chat</a>
+                </div>
+
+                <div id="contacts-list">
+                    <div class="friend-box">
+                        <div class="friend-image">
+                            <img src="Images/status/status-1.jpg" alt="Alison Mina">
+                            <div class="online-friend-sign"></div>
+                        </div>
+                        <p>Alison Mina</p>
+                    </div>
+
+                    <div class="friend-box">
+                        <div class="friend-image">
+                            <img src="Images/status/status-6.jpg" alt="Jackson Aston">
+                            <div class="online-friend-sign"></div>
+                        </div>
+                        <p>Jackson Aston</p>
+                    </div>
+
+                    <div class="friend-box">
+                        <div class="friend-image">
+                            <img src="Images/status/status-9.jpg" alt="Samona Rose">
+                            <div class="online-friend-sign"></div>
+                        </div>
+                        <p>Samona Rose</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 - TSO CreativeDev Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
